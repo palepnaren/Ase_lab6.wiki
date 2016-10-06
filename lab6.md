@@ -8,9 +8,13 @@ Screen shorts of the application:
 
 SignUp page:
 
-![signup](https://github.com/palepnaren/Ase_lab6/blob/master/Documentation/IMG_4968.JPG)
+![signup](https://github.com/palepnaren/Ase_lab6/blob/master/Documentation/IMG_4976.JPG)
 
 
 Signup page with filled details:
 
-![signup](https://github.com/palepnaren/Ase_lab6/blob/master/Documentation/IMG_4970.JPG)
+![signup](https://github.com/palepnaren/Ase_lab6/blob/master/Documentation/IMG_4977.JPG)
+
+Google maps with image as a marker:
+
+![imageMarker](https://github.com/palepnaren/Ase_lab6/blob/master/Documentation/IMG_4978.JPG)
